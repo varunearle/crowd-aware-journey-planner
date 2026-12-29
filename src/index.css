@@ -149,3 +149,6 @@ footer a { color: #0b5d3b; margin-left: 6px; }
   .panel { width: 100%; border-right: 0; flex: 1; }
   .mapwrap { height: 42vh; flex: none; }
 }
+
+/* Quiet the base map so crowd colours stand out. */
+.base-tiles { filter: grayscale(1) contrast(0.85) brightness(1.08); }

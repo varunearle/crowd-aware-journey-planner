@@ -26,8 +26,9 @@ export default function MapView({ origin, dest, journey, time, showLive, onStopC
   useEffect(() => {
     if (!el.current || map.current) return;
     const m = L.map(el.current, { zoomControl: true, attributionControl: true }).setView([28.6, 77.21], 12);
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+      className: 'base-tiles',
       maxZoom: 19,
     }).addTo(m);
     baseLayer.current = L.layerGroup().addTo(m);

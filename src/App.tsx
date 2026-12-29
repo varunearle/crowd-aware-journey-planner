@@ -270,7 +270,7 @@ function About() {
       <h3 id="privacy">Privacy policy</h3>
       <p>
         Seatwise runs entirely in your browser. It does not ask for an account, does not collect your location and does not store or
-        send the trips you search. Map tiles are loaded from CARTO and OpenStreetMap, which receive standard web request data such as
+        send the trips you search. Map tiles are loaded from OpenStreetMap, which receives standard web request data such as
         your IP address.
       </p>
       <h3 id="terms">Terms of use</h3>

@@ -1,7 +1,7 @@
 # Seatwise: crowdedness-aware journey planner
 
 **Transport Stack Hackathon 2026, prototype submission. Problem statement: Crowdedness-aware journey planner.**
-Team TOKITO.
+Team TOKITO. [Live demo](https://varunearle.github.io/crowd-aware-journey-planner/).
 
 Most journey planners answer one question: what is the fastest way? On city buses at peak hour, the fastest bus is often the one you cannot board, or the one you stand in for 70 minutes. Seatwise ranks bus journeys by **how crowded they will be** as well as how long they take, so riders can choose a seat over a few saved minutes, and operators can see where the network is running over capacity.
 
@@ -66,7 +66,7 @@ npm run dev      # http://localhost:5173
 npm run build    # static build in dist/
 ```
 
-The stack is React, TypeScript, Vite and Leaflet, with OpenStreetMap and CARTO tiles. There is no backend: everything runs in the browser and nothing about the user is stored or sent.
+The stack is React, TypeScript, Vite and Leaflet, with OpenStreetMap tiles. There is no backend: everything runs in the browser and nothing about the user is stored or sent.
 
 ## Project structure
 
